@@ -1,0 +1,521 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10051f">
+
+    <title>Sembaruthi ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =================================
+         3D ROMANTIC GAME INTRO
+    ================================== -->
+
+    <div id="loveIntro">
+
+        <div class="galaxy"></div>
+        <div class="stars"></div>
+
+        <div class="intro-content">
+
+            <p class="small-title">A SPECIAL JOURNEY BEGINS</p>
+
+            <div class="heart-world">
+
+                <div class="heart-ring ring1"></div>
+                <div class="heart-ring ring2"></div>
+
+                <div class="big-heart">❤️</div>
+
+                <div class="orbit orbit1">💗</div>
+                <div class="orbit orbit2">💕</div>
+                <div class="orbit orbit3">💖</div>
+
+            </div>
+
+            <h2 class="her-name">Sembaruthi</h2>
+
+            <p class="love-subtitle">
+                Every memory has a story.
+                Every story has you.
+            </p>
+
+            <div class="loading-text">
+                LOADING OUR LOVE STORY...
+            </div>
+
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+
+            <button id="startLove" class="start-button">
+                START OUR LOVE STORY ❤️
+            </button>
+
+            <p class="forever">
+                MADE WITH INFINITE LOVE · SANJAY ❤️
+            </p>
+
+        </div>
+
+        <div class="petals" id="introPetals"></div>
+
+    </div>
+
+
+    <!-- =================================
+         BACKGROUND STARS
+    ================================== -->
+
+    <div class="stars" id="stars"></div>
+
+
+    <!-- =================================
+         BACKGROUND MUSIC
+    ================================== -->
+
+    <audio id="birthdayMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- MUSIC BUTTON -->
+
+    <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+        ♫ Play Music
+    </button>
+
+
+    <!-- =================================
+         MAIN WEBSITE
+    ================================== -->
+
+    <main>
+
+
+        <!-- SCREEN 1: WELCOME -->
+
+        <section class="screen active" id="welcome">
+
+            <div class="glass">
+
+                <div class="heart">💗</div>
+
+                <p class="small">
+                    A SPECIAL DAY FOR SOMEONE SPECIAL
+                </p>
+
+                <h1>Happy Birthday</h1>
+
+                <h2 class="name">Sembaruthi</h2>
+
+                <p class="subtitle">
+                    You make my world more beautiful.
+                </p>
+
+                <button class="main-btn" onclick="showScreen('surprise')">
+                    Open Your Surprise ✨
+                </button>
+
+                <p class="signature">
+                    Made with ❤️ by Sanjay
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 2: SURPRISE -->
+
+        <section class="screen" id="surprise">
+
+            <div class="glass">
+
+                <div class="heart">🎂</div>
+
+                <p class="small">
+                    TODAY IS ALL ABOUT YOU
+                </p>
+
+                <h1>It's Your Day!</h1>
+
+                <p class="message">
+                    Sembaruthi, today is not just your birthday.
+                    It's the day someone beautiful came into this world.
+                    I am so lucky to have you in my life.
+                </p>
+
+                <button class="main-btn" onclick="showScreen('cake')">
+                    Next Surprise 💕
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 3: BIRTHDAY CAKE -->
+
+        <section class="screen" id="cake">
+
+            <div class="glass">
+
+                <p class="small">
+                    MAKE A WISH MY LOVE
+                </p>
+
+                <h1>Your Birthday Cake 🎂</h1>
+
+                <div class="cake">
+
+                    <div class="flame" id="flame">🔥</div>
+
+                    <div class="candle"></div>
+
+                    <div class="cake-top">💗</div>
+
+                    <div class="cake-middle"></div>
+
+                    <div class="cake-bottom"></div>
+
+                </div>
+
+                <p id="cakeMessage">
+                    Close your eyes and make a wish!
+                </p>
+
+                <button class="main-btn" onclick="blowCandles()">
+                    Blow the Candles 🕯️
+                </button>
+
+                <button class="text-btn" onclick="showScreen('memories')">
+                    See Our Memories →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 4: OUR MEMORIES -->
+
+        <section class="screen" id="memories">
+
+            <div class="glass wide">
+
+                <p class="small">
+                    6 YEARS OF LOVE ❤️
+                </p>
+
+                <h1>Our Beautiful Memories</h1>
+
+                <p class="subtitle">
+                    Six memories, countless feelings.
+                </p>
+
+
+                <!-- PHOTO GALLERY -->
+
+                <div class="gallery" id="photoGallery">
+
+                    <div class="photo-card">
+
+                        <img src="photo1.jpeg" alt="Our First Memory">
+
+                        <p>Our First Memory 💗</p>
+
+                    </div>
+
+
+                    <div class="photo-card">
+
+                        <img src="photo 2.jpeg" alt="Beautiful Moments">
+
+                        <p>Beautiful Moments 🌸</p>
+
+                    </div>
+
+
+                    <div class="photo-card">
+
+                        <img src="photo 3.jpeg" alt="Your Lovely Smile">
+
+                        <p>Your Lovely Smile 😊</p>
+
+                    </div>
+
+
+                    <div class="photo-card">
+
+                        <img src="photo 4.jpeg" alt="Unforgettable Days">
+
+                        <p>Unforgettable Days ✨</p>
+
+                    </div>
+
+
+                    <div class="photo-card">
+
+                        <img src="photo 5.jpeg" alt="My Favourite Person">
+
+                        <p>My Favourite Person 💕</p>
+
+                    </div>
+
+
+                    <div class="photo-card">
+
+                        <img src="photo 6.jpeg" alt="Always Together">
+
+                        <p>Always Together ❤️</p>
+
+                    </div>
+
+                </div>
+
+
+                <button class="main-btn" onclick="showScreen('letter')">
+                    One Last Surprise 💌
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 5: LOVE LETTER -->
+
+        <section class="screen" id="letter">
+
+            <div class="glass wide">
+
+                <div class="heart">💌</div>
+
+                <p class="small">
+                    A LETTER FROM MY HEART
+                </p>
+
+                <h1>Dear Sembaruthi</h1>
+
+                <div class="letter">
+
+                    <p><strong>Happy Birthday, my love! ❤️</strong></p>
+
+                    <p>
+                        You are one of the most beautiful
+                        parts of my life.
+                    </p>
+
+                    <p>
+                        Thank you for every smile,
+                        every memory and every moment.
+                    </p>
+
+                    <p>
+                        I don't need a perfect world.
+                        I just wish for more beautiful
+                        moments with you.
+                    </p>
+
+                    <p>
+                        Keep smiling, keep shining.
+                        You deserve all the happiness
+                        in this world.
+                    </p>
+
+                    <p class="small">
+                        6 YEARS OF LOVE ❤️
+                    </p>
+
+                    <h2>Our Beautiful Journey</h2>
+
+                    <p>
+                        Six years of memories, countless smiles,
+                        and a lifetime of love.
+                    </p>
+
+                    <p><strong>To My Sembaruthi ❤️</strong></p>
+
+                    <p>
+                        ஆறு வருடம்...
+                    </p>
+
+                    <p>
+                        இந்த ஆறு வருடத்தில் எத்தனையோ சந்தோஷங்கள்,
+                        சின்னச் சின்ன சண்டைகள், கோபங்கள், Ego,
+                        பேசாமல் இருந்த நாட்கள், ஒருவரை ஒருவர்
+                        Miss பண்ணிய தருணங்கள்...
+                    </p>
+
+                    <p>
+                        சில நேரங்களில் நம்மால் ஒருவரை ஒருவர்
+                        புரிந்துகொள்ள முடியாமல் போயிருக்கலாம்.
+                    </p>
+
+                    <p>
+                        சில நேரங்களில் என் Ego உன்னை கஷ்டப்படுத்தியிருக்கலாம்.
+                        சில நேரங்களில் உன் மனதில் என்ன இருக்கிறது என்று
+                        புரிந்துகொள்ளாமல் நான் நடந்திருக்கலாம்.
+                    </p>
+
+                    <p>
+                        அதற்கெல்லாம் உண்மையாகவே Sorry. ❤️
+                    </p>
+
+                    <p><strong>ஆனால் ஒன்று மட்டும் உண்மை...</strong></p>
+
+                    <p>
+                        நம்மிடையே எவ்வளவு சண்டைகள் வந்தாலும்,
+                        உன்னுடன் பகிர்ந்த நினைவுகள் எனக்கு எப்போதும் ஸ்பெஷல்.
+                    </p>
+
+                    <p>
+                        நீ சிரித்த தருணங்கள், என்னுடன் பேசிய நாட்கள்,
+                        சின்னச் சின்ன சந்தோஷங்கள்...
+                        எல்லாமே என் மனதில் இருக்கிறது.
+                    </p>
+
+                    <p>
+                        நான் உன்னிடம் எப்போதும் Perfect-ஆக இருக்க முடியாது.
+                        ஆனால் உன்னைப் புரிந்துகொள்ளவும்,
+                        உன் உணர்வுகளுக்கு மதிப்பளிக்கவும்,
+                        என்னை மாற்றிக்கொள்ளவும் முயற்சி செய்வேன்.
+                    </p>
+
+                    <p>
+                        இந்த Birthday Gift உனக்காக நான் கொடுக்கும்
+                        ஒரு Website மட்டும் இல்லை.
+                    </p>
+
+                    <p>
+                        நம்முடைய ஆறு வருடக் கதையை மீண்டும் ஒருமுறை
+                        உனக்குக் காட்டும் ஒரு சின்ன முயற்சி.
+                    </p>
+
+                    <p>
+                        <strong>
+                            நேற்று இருந்த காதலைவிட,
+                            நாளை இன்னும் அழகான காதலை உனக்குக் கொடுக்க
+                            வேண்டும் என்பதுதான் என் ஆசை. ❤️
+                        </strong>
+                    </p>
+
+                    <p>
+                        Happy Birthday My Sembaruthi! ❤️
+                    </p>
+
+                    <h2>
+                        6 Years of Love...
+                        And Our Story Is Still Being Written.
+                    </h2>
+
+                    <p>
+                        Forever Yours,<br>
+                        Sanjay ❤️
+                    </p>
+
+                </div>
+
+
+                <button class="main-btn" onclick="showScreen('final')">
+                    Final Surprise 💖
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCREEN 6: FINAL SURPRISE -->
+
+        <section class="screen" id="final">
+
+            <div class="glass">
+
+                <div class="heart">❤️</div>
+
+                <p class="small">
+                    MY FAVOURITE PERSON
+                </p>
+
+                <h1>Forever Yours</h1>
+
+                <h2 class="name">
+                    Sembaruthi & Sanjay
+                </h2>
+
+                <p class="subtitle">
+                    Different days, different memories,
+                    but one special place in my heart.
+                </p>
+
+                <h2 class="final-text">
+                    I Love You! 💗
+                </h2>
+
+                <p class="signature">
+                    Happy Birthday Once Again!
+                </p>
+
+                <button class="main-btn" onclick="showScreen('welcome')">
+                    Replay Our Surprise ↻
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =================================
+         FULLSCREEN PHOTO VIEWER
+    ================================== -->
+
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn"
+                onclick="closePhoto()"
+                aria-label="Close photo">
+            ×
+        </button>
+
+        <button class="photo-arrow left"
+                onclick="changePhoto(-1)"
+                aria-label="Previous photo">
+            ❮
+        </button>
+
+        <img id="fullPhoto" src="" alt="Our Memory">
+
+        <button class="photo-arrow right"
+                onclick="changePhoto(1)"
+                aria-label="Next photo">
+            ❯
+        </button>
+
+        <p id="photoCaption"></p>
+
+    </div>
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
